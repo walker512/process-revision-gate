@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "revisions": [
+    {"model":"MOCK-A", "revision":"R1", "from":"2026-01-01", "until":"2026-07-01"},
+    {"model":"MOCK-A", "revision":"R2", "from":"2026-07-01", "until":null},
+    {"model":"MOCK-B", "revision":"R2", "from":"2026-07-01", "until":null}
+  ],
+  "records": [
+    {"model":"MOCK-A", "revision":"R1", "parameter":"shadow-index", "value":"2.00", "unit":"bar", "source":"p1:t1:r2:c3"},
+    {"model":"MOCK-A", "revision":"R2", "parameter":"shadow-index", "value":"3.00", "unit":"bar", "source":"p2:t1:r2:c3"},
+    {"model":"MOCK-A", "revision":"R2", "parameter":"shadow-index", "value":"4.00", "unit":"bar", "source":"p3:t1:r2:c3"},
+    {"model":"MOCK-B", "revision":"R2", "parameter":"shadow-index", "value":"8.00", "unit":"kPa", "source":"p2:t1:r3:c3"}
+  ]
+}
